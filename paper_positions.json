@@ -24987,16 +24987,16 @@
     "base_symbol": "MOVE",
     "notional_usd": 403.77,
     "opened_at": "2026-11-28T22:02:09.716290+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-11-29T11:24:12.689012+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "MOVE/USDC PERP",
       "long_exchange": "Hyperliquid",
       "long_contract": "MOVE"
     },
-    "notes": "Bot自動エントリー: APR 2080.77% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 2080.77% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 3.5
   },
   {
     "id": "a714dd6e",
@@ -25021,15 +25021,49 @@
     "base_symbol": "JUP",
     "notional_usd": 249.84,
     "opened_at": "2026-11-29T02:57:52.852482+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-11-29T11:24:12.689012+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "JUP/USDC PERP",
       "long_exchange": "Aster",
       "long_contract": "JUPUSDT"
     },
-    "notes": "Bot自動エントリー: APR 253.30% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 253.30% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 0.54
+  },
+  {
+    "id": "5bdb696b",
+    "type": "spread",
+    "base_symbol": "SAND",
+    "notional_usd": 403.77,
+    "opened_at": "2026-11-29T11:24:12.689012+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "SAND",
+      "long_exchange": "Injective",
+      "long_contract": "SAND/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 436.60% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "82cd38df",
+    "type": "spread",
+    "base_symbol": "NEAR",
+    "notional_usd": 1094.98,
+    "opened_at": "2026-11-29T11:24:12.689012+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "NEAR/USDC PERP",
+      "long_exchange": "Aster",
+      "long_contract": "NEARUSDT"
+    },
+    "notes": "Bot自動エントリー: APR 312.10% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
