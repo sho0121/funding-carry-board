@@ -24851,16 +24851,16 @@
     "base_symbol": "MON",
     "notional_usd": 310.66,
     "opened_at": "2026-11-27T04:45:25.483193+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-11-30T10:57:43.771420+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "MON",
       "long_exchange": "Backpack",
       "long_contract": "MON_USDC_PERP"
     },
-    "notes": "Bot自動エントリー: APR 68.63% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 68.63% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 2.82
   },
   {
     "id": "94c864f8",
@@ -25055,16 +25055,16 @@
     "base_symbol": "NEAR",
     "notional_usd": 1094.98,
     "opened_at": "2026-11-29T11:24:12.689012+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-11-30T10:57:43.771420+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "NEAR/USDC PERP",
       "long_exchange": "Aster",
       "long_contract": "NEARUSDT"
     },
-    "notes": "Bot自動エントリー: APR 312.10% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 312.10% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 13.38
   },
   {
     "id": "2a4cf552",
@@ -25081,6 +25081,40 @@
       "long_contract": "S_USDC_PERP"
     },
     "notes": "Bot自動エントリー: APR 108.34% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "8b150390",
+    "type": "spread",
+    "base_symbol": "MOVE",
+    "notional_usd": 519.0,
+    "opened_at": "2026-11-30T10:57:43.771420+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "MOVE/USDC PERP",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "MOVE"
+    },
+    "notes": "Bot自動エントリー: APR 700.28% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "1e2a7052",
+    "type": "spread",
+    "base_symbol": "SKY",
+    "notional_usd": 431.11,
+    "opened_at": "2026-11-30T10:57:43.771420+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "SKY/USDC PERP",
+      "long_exchange": "Aster",
+      "long_contract": "SKYUSDT"
+    },
+    "notes": "Bot自動エントリー: APR 500.74% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
