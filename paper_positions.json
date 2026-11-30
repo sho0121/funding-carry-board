@@ -24953,16 +24953,16 @@
     "base_symbol": "ME",
     "notional_usd": 497.33,
     "opened_at": "2026-11-28T05:55:17.961379+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-11-30T01:48:36.475185+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "ME",
       "long_exchange": "Aster",
       "long_contract": "MEUSDT"
     },
-    "notes": "Bot自動エントリー: APR 854.03% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 854.03% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 0.6
   },
   {
     "id": "b16726f9",
@@ -25064,6 +25064,23 @@
       "long_contract": "NEARUSDT"
     },
     "notes": "Bot自動エントリー: APR 312.10% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "2a4cf552",
+    "type": "spread",
+    "base_symbol": "S",
+    "notional_usd": 288.99,
+    "opened_at": "2026-11-30T01:48:36.475185+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "S",
+      "long_exchange": "Backpack",
+      "long_contract": "S_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 108.34% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
