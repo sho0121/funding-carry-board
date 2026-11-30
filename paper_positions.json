@@ -25072,16 +25072,16 @@
     "base_symbol": "S",
     "notional_usd": 288.99,
     "opened_at": "2026-11-30T01:48:36.475185+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-11-30T23:55:49.514577+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "S",
       "long_exchange": "Backpack",
       "long_contract": "S_USDC_PERP"
     },
-    "notes": "Bot自動エントリー: APR 108.34% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 108.34% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.02
   },
   {
     "id": "8b150390",
@@ -25106,15 +25106,48 @@
     "base_symbol": "SKY",
     "notional_usd": 431.11,
     "opened_at": "2026-11-30T10:57:43.771420+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-11-30T23:55:49.514577+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "SKY/USDC PERP",
       "long_exchange": "Aster",
       "long_contract": "SKYUSDT"
     },
-    "notes": "Bot自動エントリー: APR 500.74% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 500.74% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 2.86
+  },
+  {
+    "id": "53835547",
+    "type": "spread",
+    "base_symbol": "SKY",
+    "notional_usd": 288.99,
+    "opened_at": "2026-11-30T23:55:49.514577+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "SKY/USDC PERP",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "SKY"
+    },
+    "notes": "Bot自動エントリー: APR 578.00% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "845184ef",
+    "type": "carry",
+    "base_symbol": "EVAA",
+    "notional_usd": 2645.61,
+    "opened_at": "2026-11-30T23:55:49.514577+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Aster",
+      "contract": "EVAAUSDT",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 490.81% / リスク倍率 1.00",
     "realized_pnl_usd": null
   }
 ]
