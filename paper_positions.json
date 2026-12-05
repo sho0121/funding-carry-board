@@ -25477,16 +25477,16 @@
     "base_symbol": "CRV",
     "notional_usd": 251.14,
     "opened_at": "2026-12-04T17:40:35.871219+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-05T23:45:12.877486+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "CRVUSDT",
       "long_exchange": "Injective",
       "long_contract": "CRV/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 480.43% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 480.43% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 3.89
   },
   {
     "id": "0f1c58c9",
@@ -25511,16 +25511,16 @@
     "base_symbol": "NIGHT",
     "notional_usd": 277.87,
     "opened_at": "2026-12-04T17:40:35.871219+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-05T23:45:12.877486+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "NIGHTUSDT",
       "long_exchange": "Injective",
       "long_contract": "NIGHT/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 329.29% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 329.29% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 2.58
   },
   {
     "id": "c8a2362c",
@@ -25638,6 +25638,40 @@
       "perp_side": "short"
     },
     "notes": "Bot自動エントリー: APR 61.63% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "d1efdefa",
+    "type": "spread",
+    "base_symbol": "ONDO",
+    "notional_usd": 529.01,
+    "opened_at": "2026-12-05T23:45:12.877486+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Backpack",
+      "short_contract": "ONDO_USDC_PERP",
+      "long_exchange": "Injective",
+      "long_contract": "ONDO/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 412.77% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "0db1afc1",
+    "type": "spread",
+    "base_symbol": "CASHCAT",
+    "notional_usd": 1166.15,
+    "opened_at": "2026-12-05T23:45:12.877486+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "CASHCAT",
+      "long_exchange": "Aster",
+      "long_contract": "CASHCATUSDT"
+    },
+    "notes": "Bot自動エントリー: APR 104.23% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
