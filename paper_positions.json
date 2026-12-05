@@ -25274,15 +25274,15 @@
     "base_symbol": "JTO",
     "notional_usd": 67.62,
     "opened_at": "2026-12-02T12:13:47.822573+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-05T08:44:32.444147+00:00",
     "legs": {
       "exchange": "Backpack",
       "contract": "JTO_USDC_PERP",
       "perp_side": "short"
     },
-    "notes": "Bot自動エントリー: APR 24.41% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 24.41% / リスク倍率 1.00 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 0.02
   },
   {
     "id": "aa90e31b",
@@ -25545,16 +25545,16 @@
     "base_symbol": "APE",
     "notional_usd": 441.8,
     "opened_at": "2026-12-05T00:31:26.052573+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-05T08:44:32.444147+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "APE/USDC PERP",
       "long_exchange": "Aster",
       "long_contract": "APEUSDT"
     },
-    "notes": "Bot自動エントリー: APR 767.92% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 767.92% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 1.28
   },
   {
     "id": "e1fa5271",
@@ -25562,16 +25562,16 @@
     "base_symbol": "ONDO",
     "notional_usd": 844.5,
     "opened_at": "2026-12-05T00:31:26.052573+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-05T08:44:32.444147+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "ONDO",
       "long_exchange": "Injective",
       "long_contract": "ONDO/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 254.59% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 254.59% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 2.57
   },
   {
     "id": "748347da",
@@ -25588,6 +25588,56 @@
       "long_contract": "MEUSDT"
     },
     "notes": "Bot自動エントリー: APR 87.30% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "6318d4e6",
+    "type": "spread",
+    "base_symbol": "APE",
+    "notional_usd": 441.82,
+    "opened_at": "2026-12-05T08:44:32.444147+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "APE/USDC PERP",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "APE"
+    },
+    "notes": "Bot自動エントリー: APR 488.39% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "2461bca4",
+    "type": "spread",
+    "base_symbol": "EIGEN",
+    "notional_usd": 844.48,
+    "opened_at": "2026-12-05T08:44:32.444147+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "EIGEN",
+      "long_exchange": "Injective",
+      "long_contract": "EIGEN/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 229.75% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "aa420f10",
+    "type": "carry",
+    "base_symbol": "B",
+    "notional_usd": 234.73,
+    "opened_at": "2026-12-05T08:44:32.444147+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Aster",
+      "contract": "BUSDT",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 61.63% / リスク倍率 1.00",
     "realized_pnl_usd": null
   }
 ]
