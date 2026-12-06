@@ -25528,16 +25528,16 @@
     "base_symbol": "VVV",
     "notional_usd": 1961.94,
     "opened_at": "2026-12-04T17:40:35.871219+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-06T15:04:11.774291+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "VVVUSDT",
       "long_exchange": "Injective",
       "long_contract": "VVV/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 246.92% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 246.92% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 36.3
   },
   {
     "id": "4c18f1da",
@@ -25596,16 +25596,16 @@
     "base_symbol": "APE",
     "notional_usd": 441.82,
     "opened_at": "2026-12-05T08:44:32.444147+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-06T15:04:11.774291+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "APE/USDC PERP",
       "long_exchange": "Hyperliquid",
       "long_contract": "APE"
     },
-    "notes": "Bot自動エントリー: APR 488.39% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 488.39% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 8.35
   },
   {
     "id": "2461bca4",
@@ -25646,16 +25646,16 @@
     "base_symbol": "ONDO",
     "notional_usd": 529.01,
     "opened_at": "2026-12-05T23:45:12.877486+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-06T15:04:11.774291+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "ONDO_USDC_PERP",
       "long_exchange": "Injective",
       "long_contract": "ONDO/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 412.77% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 412.77% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 4.33
   },
   {
     "id": "0db1afc1",
@@ -25706,6 +25706,57 @@
       "long_contract": "kPEPE"
     },
     "notes": "Bot自動エントリー: APR 70.06% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "84dfd704",
+    "type": "spread",
+    "base_symbol": "ONDO",
+    "notional_usd": 1697.77,
+    "opened_at": "2026-12-06T15:04:11.774291+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "ONDOUSDT",
+      "long_exchange": "Injective",
+      "long_contract": "ONDO/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 525.03% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "45f1c462",
+    "type": "spread",
+    "base_symbol": "VVV",
+    "notional_usd": 441.82,
+    "opened_at": "2026-12-06T15:04:11.774291+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "VVV",
+      "long_exchange": "Injective",
+      "long_contract": "VVV/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 345.41% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "1818abca",
+    "type": "spread",
+    "base_symbol": "PENGU",
+    "notional_usd": 793.18,
+    "opened_at": "2026-12-06T15:04:11.774291+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "PENGUUSDT",
+      "long_exchange": "Injective",
+      "long_contract": "PENGU/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 174.27% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
