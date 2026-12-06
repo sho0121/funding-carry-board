@@ -25579,16 +25579,16 @@
     "base_symbol": "ME",
     "notional_usd": 259.85,
     "opened_at": "2026-12-05T00:31:26.052573+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-06T22:38:04.333061+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "ME",
       "long_exchange": "Aster",
       "long_contract": "MEUSDT"
     },
-    "notes": "Bot自動エントリー: APR 87.30% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 87.30% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 1.01
   },
   {
     "id": "6318d4e6",
@@ -25731,16 +25731,16 @@
     "base_symbol": "VVV",
     "notional_usd": 441.82,
     "opened_at": "2026-12-06T15:04:11.774291+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-06T22:38:04.333061+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "VVV",
       "long_exchange": "Injective",
       "long_contract": "VVV/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 345.41% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 345.41% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 1.09
   },
   {
     "id": "1818abca",
@@ -25757,6 +25757,40 @@
       "long_contract": "PENGU/USDC PERP"
     },
     "notes": "Bot自動エントリー: APR 174.27% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "01b294d2",
+    "type": "spread",
+    "base_symbol": "APE",
+    "notional_usd": 411.2,
+    "opened_at": "2026-12-06T22:38:04.333061+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "APE/USDC PERP",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "APE"
+    },
+    "notes": "Bot自動エントリー: APR 602.92% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "a0e6d68d",
+    "type": "spread",
+    "base_symbol": "WLFI",
+    "notional_usd": 836.72,
+    "opened_at": "2026-12-06T22:38:04.333061+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "WLFIUSDT",
+      "long_exchange": "Backpack",
+      "long_contract": "WLFI_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 121.52% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
