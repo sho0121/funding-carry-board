@@ -24127,16 +24127,16 @@
     "base_symbol": "IO",
     "notional_usd": 704.51,
     "opened_at": "2026-11-23T01:22:14.977327+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-07T03:59:26.188650+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "IO",
       "long_exchange": "Injective",
       "long_contract": "IO/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 204.96% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 204.96% / リスク倍率 0.85 / 自動クローズ: 最大保有期間(14日)に到達",
+    "realized_pnl_usd": 66.8
   },
   {
     "id": "90161860",
@@ -25680,16 +25680,16 @@
     "base_symbol": "SKR",
     "notional_usd": 1072.26,
     "opened_at": "2026-12-06T05:21:55.307001+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-07T03:59:26.188650+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "SKR",
       "long_exchange": "Backpack",
       "long_contract": "SKR_USDC_PERP"
     },
-    "notes": "Bot自動エントリー: APR 98.88% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 98.88% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 0.61
   },
   {
     "id": "552db134",
@@ -25714,16 +25714,16 @@
     "base_symbol": "ONDO",
     "notional_usd": 1697.77,
     "opened_at": "2026-12-06T15:04:11.774291+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-07T03:59:26.188650+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "ONDOUSDT",
       "long_exchange": "Injective",
       "long_contract": "ONDO/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 525.03% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 525.03% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 9.57
   },
   {
     "id": "45f1c462",
@@ -25782,15 +25782,83 @@
     "base_symbol": "WLFI",
     "notional_usd": 836.72,
     "opened_at": "2026-12-06T22:38:04.333061+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-07T03:59:26.188650+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "WLFIUSDT",
       "long_exchange": "Backpack",
       "long_contract": "WLFI_USDC_PERP"
     },
-    "notes": "Bot自動エントリー: APR 121.52% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 121.52% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.37
+  },
+  {
+    "id": "5091d9dc",
+    "type": "spread",
+    "base_symbol": "ONDO",
+    "notional_usd": 475.64,
+    "opened_at": "2026-12-07T03:59:26.188650+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Backpack",
+      "short_contract": "ONDO_USDC_PERP",
+      "long_exchange": "Injective",
+      "long_contract": "ONDO/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 525.22% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "d634430e",
+    "type": "spread",
+    "base_symbol": "WLFI",
+    "notional_usd": 1117.87,
+    "opened_at": "2026-12-07T03:59:26.188650+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "WLFI/USDC PERP",
+      "long_exchange": "Backpack",
+      "long_contract": "WLFI_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 314.52% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "eb727e55",
+    "type": "spread",
+    "base_symbol": "SKY",
+    "notional_usd": 839.39,
+    "opened_at": "2026-12-07T03:59:26.188650+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "SKY",
+      "long_exchange": "Injective",
+      "long_contract": "SKY/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 305.44% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "6402ae0a",
+    "type": "spread",
+    "base_symbol": "2Z",
+    "notional_usd": 315.47,
+    "opened_at": "2026-12-07T03:59:26.188650+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "2Z",
+      "long_exchange": "Backpack",
+      "long_contract": "2Z_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 93.37% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
