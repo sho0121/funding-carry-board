@@ -24614,15 +24614,15 @@
     "base_symbol": "HYPE",
     "notional_usd": 2672.82,
     "opened_at": "2026-11-25T02:56:08.827158+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-09T14:07:20.202962+00:00",
     "legs": {
       "exchange": "Backpack",
       "contract": "HYPE_USDC_PERP",
       "perp_side": "short"
     },
-    "notes": "Bot自動エントリー: APR 10.51% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 10.51% / リスク倍率 1.00 / 自動クローズ: 最大保有期間(14日)に到達",
+    "realized_pnl_usd": 8.26
   },
   {
     "id": "fcb46223",
@@ -26019,16 +26019,16 @@
     "base_symbol": "LAYER",
     "notional_usd": 686.08,
     "opened_at": "2026-12-08T15:10:47.748719+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-09T14:07:20.202962+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "LAYER",
       "long_exchange": "Injective",
       "long_contract": "LAYER/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 299.63% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 299.63% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -2.16
   },
   {
     "id": "139ade0b",
@@ -26104,16 +26104,16 @@
     "base_symbol": "CRV",
     "notional_usd": 770.08,
     "opened_at": "2026-12-09T01:39:04.638565+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-09T14:07:20.202962+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "CRVUSDT",
       "long_exchange": "Backpack",
       "long_contract": "CRV_USDC_PERP"
     },
-    "notes": "Bot自動エントリー: APR 70.65% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 70.65% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.93
   },
   {
     "id": "6efefd3f",
@@ -26121,15 +26121,15 @@
     "base_symbol": "PAXG",
     "notional_usd": 240.25,
     "opened_at": "2026-12-09T01:39:04.638565+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-09T14:07:20.202962+00:00",
     "legs": {
       "exchange": "Backpack",
       "contract": "PAXG_USDC_PERP",
       "perp_side": "short"
     },
-    "notes": "Bot自動エントリー: APR 23.14% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 23.14% / リスク倍率 1.00 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.2
   },
   {
     "id": "d1b813af",
@@ -26161,6 +26161,73 @@
       "perp_side": "short"
     },
     "notes": "Bot自動エントリー: APR 16.64% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "286de815",
+    "type": "spread",
+    "base_symbol": "NATGAS",
+    "notional_usd": 365.77,
+    "opened_at": "2026-12-09T14:07:20.202962+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "NATGAS/USDC PERP",
+      "long_exchange": "Aster",
+      "long_contract": "NATGASUSDT"
+    },
+    "notes": "Bot自動エントリー: APR 703.91% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "04cbe3b3",
+    "type": "spread",
+    "base_symbol": "ZETA",
+    "notional_usd": 320.31,
+    "opened_at": "2026-12-09T14:07:20.202962+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "ZETA/USDC PERP",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "ZETA"
+    },
+    "notes": "Bot自動エントリー: APR 701.61% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "ad3d0016",
+    "type": "spread",
+    "base_symbol": "SAGA",
+    "notional_usd": 365.77,
+    "opened_at": "2026-12-09T14:07:20.202962+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "SAGA",
+      "long_exchange": "Aster",
+      "long_contract": "SAGAUSDT"
+    },
+    "notes": "Bot自動エントリー: APR 179.77% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "7e1c2992",
+    "type": "carry",
+    "base_symbol": "XRP",
+    "notional_usd": 2665.16,
+    "opened_at": "2026-12-09T14:07:20.202962+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Backpack",
+      "contract": "XRP_USDC_PERP",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 10.89% / リスク倍率 1.00",
     "realized_pnl_usd": null
   }
 ]
