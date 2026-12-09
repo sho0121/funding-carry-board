@@ -24514,15 +24514,15 @@
     "base_symbol": "TAG",
     "notional_usd": 344.21,
     "opened_at": "2026-11-24T18:36:49.002117+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-09T01:39:04.638565+00:00",
     "legs": {
       "exchange": "Aster",
       "contract": "TAGUSDT",
       "perp_side": "short"
     },
-    "notes": "Bot自動エントリー: APR 11.13% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 11.13% / リスク倍率 1.00 / 自動クローズ: 最大保有期間(14日)に到達",
+    "realized_pnl_usd": 4.99
   },
   {
     "id": "187754c1",
@@ -25884,16 +25884,16 @@
     "base_symbol": "CRV",
     "notional_usd": 365.55,
     "opened_at": "2026-12-07T14:43:40.163928+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-09T01:39:04.638565+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "CRVUSDT",
       "long_exchange": "Injective",
       "long_contract": "CRV/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 494.34% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 494.34% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 4.07
   },
   {
     "id": "f3711311",
@@ -25952,16 +25952,16 @@
     "base_symbol": "ONDO",
     "notional_usd": 793.29,
     "opened_at": "2026-12-08T03:59:01.885877+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-09T01:39:04.638565+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "ONDO_USDC_PERP",
       "long_exchange": "Injective",
       "long_contract": "ONDO/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 507.41% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 507.41% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 6.97
   },
   {
     "id": "c4064c6c",
@@ -25985,16 +25985,16 @@
     "base_symbol": "REZ",
     "notional_usd": 330.21,
     "opened_at": "2026-12-08T15:10:47.748719+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-09T01:39:04.638565+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "REZUSDT",
       "long_exchange": "Injective",
       "long_contract": "REZ/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 462.47% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 462.47% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 1.26
   },
   {
     "id": "2b789289",
@@ -26002,16 +26002,16 @@
     "base_symbol": "NATGAS",
     "notional_usd": 135.7,
     "opened_at": "2026-12-08T15:10:47.748719+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-09T01:39:04.638565+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "NATGAS/USDC PERP",
       "long_exchange": "Aster",
       "long_contract": "NATGASUSDT"
     },
-    "notes": "Bot自動エントリー: APR 407.61% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 407.61% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 1.62
   },
   {
     "id": "9bbb3404",
@@ -26053,15 +26053,114 @@
     "base_symbol": "STRK",
     "notional_usd": 1158.84,
     "opened_at": "2026-12-08T15:10:47.748719+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-09T01:39:04.638565+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "STRK",
       "long_exchange": "Backpack",
       "long_contract": "STRK_USDC_PERP"
     },
-    "notes": "Bot自動エントリー: APR 52.45% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 52.45% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -1.64
+  },
+  {
+    "id": "18a56fdd",
+    "type": "spread",
+    "base_symbol": "DYDX",
+    "notional_usd": 951.86,
+    "opened_at": "2026-12-09T01:39:04.638565+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "DYDX/USDC PERP",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "DYDX"
+    },
+    "notes": "Bot自動エントリー: APR 532.75% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "3ee32724",
+    "type": "spread",
+    "base_symbol": "REZ",
+    "notional_usd": 672.89,
+    "opened_at": "2026-12-09T01:39:04.638565+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "REZ",
+      "long_exchange": "Injective",
+      "long_contract": "REZ/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 517.54% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "634f8ad7",
+    "type": "spread",
+    "base_symbol": "CRV",
+    "notional_usd": 770.08,
+    "opened_at": "2026-12-09T01:39:04.638565+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "CRVUSDT",
+      "long_exchange": "Backpack",
+      "long_contract": "CRV_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 70.65% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "6efefd3f",
+    "type": "carry",
+    "base_symbol": "PAXG",
+    "notional_usd": 240.25,
+    "opened_at": "2026-12-09T01:39:04.638565+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Backpack",
+      "contract": "PAXG_USDC_PERP",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 23.14% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "d1b813af",
+    "type": "carry",
+    "base_symbol": "STAR",
+    "notional_usd": 396.45,
+    "opened_at": "2026-12-09T01:39:04.638565+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Aster",
+      "contract": "STARUSDT",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 22.84% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "b5116059",
+    "type": "carry",
+    "base_symbol": "ZEC",
+    "notional_usd": 96.27,
+    "opened_at": "2026-12-09T01:39:04.638565+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Backpack",
+      "contract": "ZEC_USDC_PERP",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 16.64% / リスク倍率 1.00",
     "realized_pnl_usd": null
   }
 ]
