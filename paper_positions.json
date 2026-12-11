@@ -26355,16 +26355,16 @@
     "base_symbol": "JUP",
     "notional_usd": 727.27,
     "opened_at": "2026-12-10T21:49:31.850241+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-11T11:23:03.866303+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "JUP_USDC_PERP",
       "long_exchange": "Injective",
       "long_contract": "JUP/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 277.86% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 277.86% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 4.99
   },
   {
     "id": "89b07485",
@@ -26372,16 +26372,16 @@
     "base_symbol": "BERA",
     "notional_usd": 473.14,
     "opened_at": "2026-12-10T21:49:31.850241+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-11T11:23:03.866303+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "BERA_USDC_PERP",
       "long_exchange": "Injective",
       "long_contract": "BERA/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 196.78% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 196.78% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 1.48
   },
   {
     "id": "d2311b32",
@@ -26389,16 +26389,16 @@
     "base_symbol": "WLFI",
     "notional_usd": 587.85,
     "opened_at": "2026-12-10T21:49:31.850241+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-11T11:23:03.866303+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "WLFI_USDC_PERP",
       "long_exchange": "Hyperliquid",
       "long_contract": "WLFI"
     },
-    "notes": "Bot自動エントリー: APR 25.29% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 25.29% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.81
   },
   {
     "id": "4b9d6e43",
@@ -26406,15 +26406,82 @@
     "base_symbol": "ASTER",
     "notional_usd": 430.14,
     "opened_at": "2026-12-10T21:49:31.850241+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-11T11:23:03.866303+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "ASTER",
       "long_exchange": "Backpack",
       "long_contract": "ASTER_USDC_PERP"
     },
-    "notes": "Bot自動エントリー: APR 14.92% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 14.92% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.39
+  },
+  {
+    "id": "998316cb",
+    "type": "spread",
+    "base_symbol": "APE",
+    "notional_usd": 271.28,
+    "opened_at": "2026-12-11T11:23:03.866303+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "APE/USDC PERP",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "APE"
+    },
+    "notes": "Bot自動エントリー: APR 443.75% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "e2487025",
+    "type": "spread",
+    "base_symbol": "JUP",
+    "notional_usd": 929.13,
+    "opened_at": "2026-12-11T11:23:03.866303+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "JUP",
+      "long_exchange": "Injective",
+      "long_contract": "JUP/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 332.94% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "6a484471",
+    "type": "spread",
+    "base_symbol": "SKR",
+    "notional_usd": 299.35,
+    "opened_at": "2026-12-11T11:23:03.866303+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Backpack",
+      "short_contract": "SKR_USDC_PERP",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "SKR"
+    },
+    "notes": "Bot自動エントリー: APR 35.96% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "8a95cd00",
+    "type": "carry",
+    "base_symbol": "PURR",
+    "notional_usd": 479.87,
+    "opened_at": "2026-12-11T11:23:03.866303+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Hyperliquid",
+      "contract": "PURR",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 11.00% / リスク倍率 1.00",
     "realized_pnl_usd": null
   }
 ]
