@@ -26137,15 +26137,15 @@
     "base_symbol": "STAR",
     "notional_usd": 396.45,
     "opened_at": "2026-12-09T01:39:04.638565+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-12T20:27:17.431093+00:00",
     "legs": {
       "exchange": "Aster",
       "contract": "STARUSDT",
       "perp_side": "short"
     },
-    "notes": "Bot自動エントリー: APR 22.84% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 22.84% / リスク倍率 1.00 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 1.47
   },
   {
     "id": "b5116059",
@@ -26523,15 +26523,48 @@
     "base_symbol": "UMA",
     "notional_usd": 173.19,
     "opened_at": "2026-12-12T05:00:41.853166+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-12T20:27:17.431093+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "UMAUSDT",
       "long_exchange": "Hyperliquid",
       "long_contract": "UMA"
     },
-    "notes": "Bot自動エントリー: APR 103.66% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 103.66% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.14
+  },
+  {
+    "id": "eb2c79f2",
+    "type": "carry",
+    "base_symbol": "B",
+    "notional_usd": 284.15,
+    "opened_at": "2026-12-12T20:27:17.431093+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Aster",
+      "contract": "BUSDT",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 44.03% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "bc28fa9e",
+    "type": "spread",
+    "base_symbol": "WLFI",
+    "notional_usd": 285.49,
+    "opened_at": "2026-12-12T20:27:17.431093+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "WLFIUSDT",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "WLFI"
+    },
+    "notes": "Bot自動エントリー: APR 35.38% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
