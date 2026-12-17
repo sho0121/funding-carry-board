@@ -26070,16 +26070,16 @@
     "base_symbol": "DYDX",
     "notional_usd": 951.86,
     "opened_at": "2026-12-09T01:39:04.638565+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-17T04:18:33.779162+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "DYDX/USDC PERP",
       "long_exchange": "Hyperliquid",
       "long_contract": "DYDX"
     },
-    "notes": "Bot自動エントリー: APR 532.75% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 532.75% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 84.91
   },
   {
     "id": "3ee32724",
@@ -26590,16 +26590,16 @@
     "base_symbol": "ASTER",
     "notional_usd": 479.87,
     "opened_at": "2026-12-13T09:00:37.660897+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-17T04:18:33.779162+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "ASTERUSDT",
       "long_exchange": "Injective",
       "long_contract": "ASTER/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 194.02% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 194.02% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 19.47
   },
   {
     "id": "051aecc2",
@@ -26791,15 +26791,49 @@
     "base_symbol": "TRUMP",
     "notional_usd": 364.93,
     "opened_at": "2026-12-16T23:46:42.906022+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-17T04:18:33.779162+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "TRUMP_USDC_PERP",
       "long_exchange": "Hyperliquid",
       "long_contract": "TRUMP"
     },
-    "notes": "Bot自動エントリー: APR 26.41% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 26.41% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.65
+  },
+  {
+    "id": "0ecee26b",
+    "type": "spread",
+    "base_symbol": "MNT",
+    "notional_usd": 1363.51,
+    "opened_at": "2026-12-17T04:18:33.779162+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "MNT",
+      "long_exchange": "Injective",
+      "long_contract": "MNT/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 493.60% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "daa44833",
+    "type": "spread",
+    "base_symbol": "LIT",
+    "notional_usd": 433.15,
+    "opened_at": "2026-12-17T04:18:33.779162+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Backpack",
+      "short_contract": "LIT_USDC_PERP",
+      "long_exchange": "Aster",
+      "long_contract": "LITUSDT"
+    },
+    "notes": "Bot自動エントリー: APR 65.20% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
