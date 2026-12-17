@@ -26825,15 +26825,48 @@
     "base_symbol": "LIT",
     "notional_usd": 433.15,
     "opened_at": "2026-12-17T04:18:33.779162+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-17T11:27:54.743567+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "LIT_USDC_PERP",
       "long_exchange": "Aster",
       "long_contract": "LITUSDT"
     },
-    "notes": "Bot自動エントリー: APR 65.20% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 65.20% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.69
+  },
+  {
+    "id": "9a7b8770",
+    "type": "spread",
+    "base_symbol": "NEAR",
+    "notional_usd": 68.22,
+    "opened_at": "2026-12-17T11:27:54.743567+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Backpack",
+      "short_contract": "NEAR_USDC_PERP",
+      "long_exchange": "Injective",
+      "long_contract": "NEAR/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 448.79% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "860d7128",
+    "type": "carry",
+    "base_symbol": "STAR",
+    "notional_usd": 364.93,
+    "opened_at": "2026-12-17T11:27:54.743567+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Aster",
+      "contract": "STARUSDT",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 15.58% / リスク倍率 1.00",
     "realized_pnl_usd": null
   }
 ]
