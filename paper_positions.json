@@ -26977,16 +26977,16 @@
     "base_symbol": "ENA",
     "notional_usd": 555.24,
     "opened_at": "2026-12-18T07:42:26.396535+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-18T23:20:22.591642+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "ENA/USDC PERP",
       "long_exchange": "Hyperliquid",
       "long_contract": "ENA"
     },
-    "notes": "Bot自動エントリー: APR 120.69% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 120.69% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.45
   },
   {
     "id": "63ebf5ee",
@@ -27138,6 +27138,23 @@
       "long_contract": "S/USDC PERP"
     },
     "notes": "Bot自動エントリー: APR 544.06% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "0c30a9af",
+    "type": "spread",
+    "base_symbol": "PENGU",
+    "notional_usd": 371.68,
+    "opened_at": "2026-12-18T23:20:22.591642+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "PENGU/USDC PERP",
+      "long_exchange": "Backpack",
+      "long_contract": "PENGU_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 538.75% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
