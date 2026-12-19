@@ -26607,15 +26607,15 @@
     "base_symbol": "PAXG",
     "notional_usd": 381.76,
     "opened_at": "2026-12-13T09:00:37.660897+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-19T22:46:06.681972+00:00",
     "legs": {
       "exchange": "Backpack",
       "contract": "PAXG_USDC_PERP",
       "perp_side": "short"
     },
-    "notes": "Bot自動エントリー: APR 10.16% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 10.16% / リスク倍率 1.00 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 0.34
   },
   {
     "id": "62e27495",
@@ -27078,16 +27078,16 @@
     "base_symbol": "PONS",
     "notional_usd": 390.12,
     "opened_at": "2026-12-18T19:29:39.073186+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-19T22:46:06.681972+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "PONSUSDT",
       "long_exchange": "Injective",
       "long_contract": "PONS/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 557.06% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 557.06% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 6.24
   },
   {
     "id": "7e72dc58",
@@ -27189,6 +27189,40 @@
       "long_contract": "PENGU_USDC_PERP"
     },
     "notes": "Bot自動エントリー: APR 542.07% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "8ae89220",
+    "type": "spread",
+    "base_symbol": "BERA",
+    "notional_usd": 578.13,
+    "opened_at": "2026-12-19T22:46:06.681972+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "BERA/USDC PERP",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "BERA"
+    },
+    "notes": "Bot自動エントリー: APR 518.99% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "0add8b2c",
+    "type": "spread",
+    "base_symbol": "CASHCAT",
+    "notional_usd": 193.75,
+    "opened_at": "2026-12-19T22:46:06.681972+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "CASHCAT/USDC PERP",
+      "long_exchange": "Aster",
+      "long_contract": "CASHCATUSDT"
+    },
+    "notes": "Bot自動エントリー: APR 307.16% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
