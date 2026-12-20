@@ -27248,16 +27248,16 @@
     "base_symbol": "PONS",
     "notional_usd": 207.01,
     "opened_at": "2026-12-20T14:03:13.366675+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-20T18:18:08.333917+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "PONS",
       "long_exchange": "Injective",
       "long_contract": "PONS/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 554.77% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 554.77% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 0.12
   },
   {
     "id": "68656a33",
@@ -27265,15 +27265,49 @@
     "base_symbol": "VVV",
     "notional_usd": 193.75,
     "opened_at": "2026-12-20T14:03:13.366675+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-20T18:18:08.333917+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "VVVUSDT",
       "long_exchange": "Injective",
       "long_contract": "VVV/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 314.86% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 314.86% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.52
+  },
+  {
+    "id": "ca792acb",
+    "type": "spread",
+    "base_symbol": "KAITO",
+    "notional_usd": 206.73,
+    "opened_at": "2026-12-20T18:18:08.333917+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "KAITO/USDC PERP",
+      "long_exchange": "Backpack",
+      "long_contract": "KAITO_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 535.41% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "88d10e91",
+    "type": "spread",
+    "base_symbol": "RUNE",
+    "notional_usd": 194.03,
+    "opened_at": "2026-12-20T18:18:08.333917+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "RUNE",
+      "long_exchange": "Injective",
+      "long_contract": "RUNE/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 474.29% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
