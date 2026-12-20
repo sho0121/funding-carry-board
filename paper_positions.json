@@ -27011,16 +27011,16 @@
     "base_symbol": "LINK",
     "notional_usd": 207.01,
     "opened_at": "2026-12-18T07:42:26.396535+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-20T14:03:13.366675+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "LINK",
       "long_exchange": "Injective",
       "long_contract": "LINK/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 50.06% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 50.06% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 0.53
   },
   {
     "id": "350a389d",
@@ -27231,15 +27231,49 @@
     "base_symbol": "ASTER",
     "notional_usd": 193.75,
     "opened_at": "2026-12-20T01:42:27.045638+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-20T14:03:13.366675+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "ASTERUSDT",
       "long_exchange": "Injective",
       "long_contract": "ASTER/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 293.73% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 293.73% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.2
+  },
+  {
+    "id": "3e0fe95d",
+    "type": "spread",
+    "base_symbol": "PONS",
+    "notional_usd": 207.01,
+    "opened_at": "2026-12-20T14:03:13.366675+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "PONS",
+      "long_exchange": "Injective",
+      "long_contract": "PONS/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 554.77% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "68656a33",
+    "type": "spread",
+    "base_symbol": "VVV",
+    "notional_usd": 193.75,
+    "opened_at": "2026-12-20T14:03:13.366675+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "VVVUSDT",
+      "long_exchange": "Injective",
+      "long_contract": "VVV/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 314.86% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
