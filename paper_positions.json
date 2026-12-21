@@ -25969,15 +25969,15 @@
     "base_symbol": "EVAA",
     "notional_usd": 2900.06,
     "opened_at": "2026-12-08T03:59:01.885877+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-21T18:35:14.889701+00:00",
     "legs": {
       "exchange": "Aster",
       "contract": "EVAAUSDT",
       "perp_side": "short"
     },
-    "notes": "Bot自動エントリー: APR 316.90% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 316.90% / リスク倍率 1.00 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 33.72
   },
   {
     "id": "e14bd12f",
@@ -27112,16 +27112,16 @@
     "base_symbol": "DASH",
     "notional_usd": 543.53,
     "opened_at": "2026-12-18T19:29:39.073186+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-21T18:35:14.889701+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "DASH",
       "long_exchange": "Injective",
       "long_contract": "DASH/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 547.67% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 547.67% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 18.84
   },
   {
     "id": "177c6cfd",
@@ -27282,16 +27282,16 @@
     "base_symbol": "KAITO",
     "notional_usd": 206.73,
     "opened_at": "2026-12-20T18:18:08.333917+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-21T18:35:14.889701+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "KAITO/USDC PERP",
       "long_exchange": "Backpack",
       "long_contract": "KAITO_USDC_PERP"
     },
-    "notes": "Bot自動エントリー: APR 535.41% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 535.41% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 2.28
   },
   {
     "id": "88d10e91",
@@ -27308,6 +27308,74 @@
       "long_contract": "RUNE/USDC PERP"
     },
     "notes": "Bot自動エントリー: APR 474.29% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "27820ba3",
+    "type": "spread",
+    "base_symbol": "INIT",
+    "notional_usd": 556.51,
+    "opened_at": "2026-12-21T18:35:14.889701+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "INITUSDT",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "INIT"
+    },
+    "notes": "Bot自動エントリー: APR 568.07% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "263e6f8e",
+    "type": "spread",
+    "base_symbol": "PONS",
+    "notional_usd": 711.52,
+    "opened_at": "2026-12-21T18:35:14.889701+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "PONSUSDT",
+      "long_exchange": "Injective",
+      "long_contract": "PONS/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 564.08% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "cc3ccd89",
+    "type": "spread",
+    "base_symbol": "SCR",
+    "notional_usd": 365.35,
+    "opened_at": "2026-12-21T18:35:14.889701+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "SCRUSDT",
+      "long_exchange": "Injective",
+      "long_contract": "SCR/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 543.01% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "6c6538f8",
+    "type": "spread",
+    "base_symbol": "BE",
+    "notional_usd": 1496.86,
+    "opened_at": "2026-12-21T18:35:14.889701+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "BE/USDC PERP",
+      "long_exchange": "Aster",
+      "long_contract": "BEUSDT"
+    },
+    "notes": "Bot自動エントリー: APR 539.32% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
