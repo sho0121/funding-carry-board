@@ -27621,15 +27621,32 @@
     "base_symbol": "HYPE",
     "notional_usd": 1107.2,
     "opened_at": "2026-12-23T01:59:26.536861+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-23T08:15:31.217296+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "HYPE_USDC_PERP",
       "long_exchange": "Injective",
       "long_contract": "HYPE/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 68.72% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 68.72% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -1.67
+  },
+  {
+    "id": "b17f0eff",
+    "type": "spread",
+    "base_symbol": "LIT",
+    "notional_usd": 1107.2,
+    "opened_at": "2026-12-23T08:15:31.217296+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Backpack",
+      "short_contract": "LIT_USDC_PERP",
+      "long_exchange": "Injective",
+      "long_contract": "LIT/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 265.91% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
