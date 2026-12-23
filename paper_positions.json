@@ -27384,16 +27384,16 @@
     "base_symbol": "PONS",
     "notional_usd": 1134.64,
     "opened_at": "2026-12-22T08:24:41.097437+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-23T01:59:26.536861+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "PONS",
       "long_exchange": "Injective",
       "long_contract": "PONS/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 555.17% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 555.17% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 1.8
   },
   {
     "id": "b2e60767",
@@ -27570,15 +27570,66 @@
     "base_symbol": "LIT",
     "notional_usd": 1533.56,
     "opened_at": "2026-12-22T21:50:55.135328+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-23T01:59:26.536861+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "LIT_USDC_PERP",
       "long_exchange": "Injective",
       "long_contract": "LIT/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 338.64% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 338.64% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -2.48
+  },
+  {
+    "id": "ebdf9ffe",
+    "type": "spread",
+    "base_symbol": "TRX",
+    "notional_usd": 1134.64,
+    "opened_at": "2026-12-23T01:59:26.536861+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "TRX",
+      "long_exchange": "Injective",
+      "long_contract": "TRX/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 453.25% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "b63f96fa",
+    "type": "spread",
+    "base_symbol": "NEIRO",
+    "notional_usd": 426.36,
+    "opened_at": "2026-12-23T01:59:26.536861+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "NEIROUSDT",
+      "long_exchange": "Injective",
+      "long_contract": "NEIRO/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 145.70% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "e0362084",
+    "type": "spread",
+    "base_symbol": "HYPE",
+    "notional_usd": 1107.2,
+    "opened_at": "2026-12-23T01:59:26.536861+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Backpack",
+      "short_contract": "HYPE_USDC_PERP",
+      "long_exchange": "Injective",
+      "long_contract": "HYPE/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 68.72% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
