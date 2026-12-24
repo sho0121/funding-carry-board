@@ -27807,16 +27807,16 @@
     "base_symbol": "JUP",
     "notional_usd": 572.89,
     "opened_at": "2026-12-24T09:47:34.634164+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-24T21:55:47.863410+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "JUP_USDC_PERP",
       "long_exchange": "Injective",
       "long_contract": "JUP/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 234.10% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 234.10% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.68
   },
   {
     "id": "1103de2a",
@@ -27824,15 +27824,49 @@
     "base_symbol": "NOT",
     "notional_usd": 613.53,
     "opened_at": "2026-12-24T17:02:42.606849+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-24T21:55:47.863410+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "NOT/USDC PERP",
       "long_exchange": "Hyperliquid",
       "long_contract": "NOT"
     },
-    "notes": "Bot自動エントリー: APR 401.00% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 401.00% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.81
+  },
+  {
+    "id": "e5728dd9",
+    "type": "spread",
+    "base_symbol": "PYTH",
+    "notional_usd": 613.53,
+    "opened_at": "2026-12-24T21:55:47.863410+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "PYTH",
+      "long_exchange": "Injective",
+      "long_contract": "PYTH/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 392.64% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "0dd041b2",
+    "type": "spread",
+    "base_symbol": "JUP",
+    "notional_usd": 392.05,
+    "opened_at": "2026-12-24T21:55:47.863410+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "JUPUSDT",
+      "long_exchange": "Injective",
+      "long_contract": "JUP/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 219.95% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
