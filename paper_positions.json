@@ -27723,16 +27723,16 @@
     "base_symbol": "XRP",
     "notional_usd": 1610.2,
     "opened_at": "2026-12-23T21:50:55.511217+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-24T02:13:37.454208+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "XRP_USDC_PERP",
       "long_exchange": "Injective",
       "long_contract": "XRP/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 69.30% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 69.30% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -3.08
   },
   {
     "id": "ea734780",
@@ -27748,6 +27748,23 @@
       "perp_side": "short"
     },
     "notes": "Bot自動エントリー: APR 19.90% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "751933c9",
+    "type": "spread",
+    "base_symbol": "CC",
+    "notional_usd": 768.28,
+    "opened_at": "2026-12-24T02:13:37.454208+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "CC/USDC PERP",
+      "long_exchange": "Backpack",
+      "long_contract": "CC_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 70.07% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
