@@ -27452,16 +27452,16 @@
     "base_symbol": "O",
     "notional_usd": 770.05,
     "opened_at": "2026-12-22T16:31:08.245246+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-25T21:55:48.238249+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "O/USDC PERP",
       "long_exchange": "Aster",
       "long_contract": "OUSDT"
     },
-    "notes": "Bot自動エントリー: APR 2421.73% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 2421.73% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 41.48
   },
   {
     "id": "45b60918",
@@ -28018,6 +28018,23 @@
       "perp_side": "short"
     },
     "notes": "Bot自動エントリー: APR 13.83% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "8ebecd68",
+    "type": "spread",
+    "base_symbol": "ASTER",
+    "notional_usd": 770.05,
+    "opened_at": "2026-12-25T21:55:48.238249+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "ASTERUSDT",
+      "long_exchange": "Injective",
+      "long_contract": "ASTER/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 81.97% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
