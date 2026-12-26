@@ -28060,16 +28060,16 @@
     "base_symbol": "CC",
     "notional_usd": 871.91,
     "opened_at": "2026-12-26T02:02:06.209853+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-26T15:31:51.015179+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "CCUSDT",
       "long_exchange": "Backpack",
       "long_contract": "CC_USDC_PERP"
     },
-    "notes": "Bot自動エントリー: APR 103.75% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 103.75% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.83
   },
   {
     "id": "f4f53bc9",
@@ -28077,15 +28077,49 @@
     "base_symbol": "SPCX",
     "notional_usd": 569.35,
     "opened_at": "2026-12-26T02:02:06.209853+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-26T15:31:51.015179+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "SPCX/USDC PERP",
       "long_exchange": "Aster",
       "long_contract": "SPCXUSD1"
     },
-    "notes": "Bot自動エントリー: APR 81.59% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 81.59% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.08
+  },
+  {
+    "id": "afbe5a71",
+    "type": "spread",
+    "base_symbol": "BCH",
+    "notional_usd": 1016.07,
+    "opened_at": "2026-12-26T15:31:51.015179+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "BCHUSDT",
+      "long_exchange": "Injective",
+      "long_contract": "BCH/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 467.57% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "2975ee6d",
+    "type": "spread",
+    "base_symbol": "SPCX",
+    "notional_usd": 425.19,
+    "opened_at": "2026-12-26T15:31:51.015179+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "SPCXUSDT",
+      "long_exchange": "Aster",
+      "long_contract": "SPCXUSD1"
+    },
+    "notes": "Bot自動エントリー: APR 60.32% / リスク倍率 1.00",
     "realized_pnl_usd": null
   }
 ]
