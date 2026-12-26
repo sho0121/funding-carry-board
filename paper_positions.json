@@ -26540,15 +26540,15 @@
     "base_symbol": "B",
     "notional_usd": 284.15,
     "opened_at": "2026-12-12T20:27:17.431093+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-26T23:21:43.754885+00:00",
     "legs": {
       "exchange": "Aster",
       "contract": "BUSDT",
       "perp_side": "short"
     },
-    "notes": "Bot自動エントリー: APR 44.03% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 44.03% / リスク倍率 1.00 / 自動クローズ: 最大保有期間(14日)に到達",
+    "realized_pnl_usd": 6.38
   },
   {
     "id": "bc28fa9e",
@@ -27740,15 +27740,15 @@
     "base_symbol": "ZEC",
     "notional_usd": 1823.95,
     "opened_at": "2026-12-23T21:50:55.511217+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-26T23:21:43.754885+00:00",
     "legs": {
       "exchange": "Backpack",
       "contract": "ZEC_USDC_PERP",
       "perp_side": "short"
     },
-    "notes": "Bot自動エントリー: APR 19.90% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 19.90% / リスク倍率 1.00 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 2.92
   },
   {
     "id": "751933c9",
@@ -28162,16 +28162,16 @@
     "base_symbol": "DOGE",
     "notional_usd": 770.65,
     "opened_at": "2026-12-26T19:55:16.748262+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-26T23:21:43.754885+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "DOGEUSDT",
       "long_exchange": "Injective",
       "long_contract": "DOGE/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 59.87% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 59.87% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -1.33
   },
   {
     "id": "fe6444ca",
@@ -28179,15 +28179,81 @@
     "base_symbol": "W",
     "notional_usd": 677.31,
     "opened_at": "2026-12-26T19:55:16.748262+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-26T23:21:43.754885+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "W/USDC PERP",
       "long_exchange": "Backpack",
       "long_contract": "W_USDC_PERP"
     },
-    "notes": "Bot自動エントリー: APR 32.44% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 32.44% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -1.2
+  },
+  {
+    "id": "42cd929a",
+    "type": "spread",
+    "base_symbol": "BCH",
+    "notional_usd": 1054.8,
+    "opened_at": "2026-12-26T23:21:43.754885+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "BCHUSDT",
+      "long_exchange": "Injective",
+      "long_contract": "BCH/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 467.57% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "d689b59d",
+    "type": "spread",
+    "base_symbol": "MON",
+    "notional_usd": 713.18,
+    "opened_at": "2026-12-26T23:21:43.754885+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "MON/USDC PERP",
+      "long_exchange": "Backpack",
+      "long_contract": "MON_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 29.46% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "83b9b9ef",
+    "type": "carry",
+    "base_symbol": "XRP",
+    "notional_usd": 635.91,
+    "opened_at": "2026-12-26T23:21:43.754885+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Backpack",
+      "contract": "XRP_USDC_PERP",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 10.95% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "c8349271",
+    "type": "carry",
+    "base_symbol": "SUI",
+    "notional_usd": 391.76,
+    "opened_at": "2026-12-26T23:21:43.754885+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Backpack",
+      "contract": "SUI_USDC_PERP",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 10.90% / リスク倍率 1.00",
     "realized_pnl_usd": null
   }
 ]
