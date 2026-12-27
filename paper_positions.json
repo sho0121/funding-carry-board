@@ -27926,16 +27926,16 @@
     "base_symbol": "JTO",
     "notional_usd": 1614.51,
     "opened_at": "2026-12-25T17:02:33.118035+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-27T21:50:45.527780+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "JTO",
       "long_exchange": "Injective",
       "long_contract": "JTO/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 391.69% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 391.69% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 15.18
   },
   {
     "id": "b21b2c27",
@@ -28145,16 +28145,16 @@
     "base_symbol": "ORCA",
     "notional_usd": 628.34,
     "opened_at": "2026-12-26T19:55:16.748262+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-27T21:50:45.527780+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "ORCA/USDC PERP",
       "long_exchange": "Aster",
       "long_contract": "ORCAUSDT"
     },
-    "notes": "Bot自動エントリー: APR 71.43% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 71.43% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 0.6
   },
   {
     "id": "2457855b",
@@ -28246,15 +28246,15 @@
     "base_symbol": "SUI",
     "notional_usd": 391.76,
     "opened_at": "2026-12-26T23:21:43.754885+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-27T21:50:45.527780+00:00",
     "legs": {
       "exchange": "Backpack",
       "contract": "SUI_USDC_PERP",
       "perp_side": "short"
     },
-    "notes": "Bot自動エントリー: APR 10.90% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 10.90% / リスク倍率 1.00 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.28
   },
   {
     "id": "4584e84f",
@@ -28346,16 +28346,16 @@
     "base_symbol": "MOVE",
     "notional_usd": 1173.76,
     "opened_at": "2026-12-27T10:57:29.923287+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-27T21:50:45.527780+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "MOVE/USDC PERP",
       "long_exchange": "Aster",
       "long_contract": "MOVEUSDT"
     },
-    "notes": "Bot自動エントリー: APR 2660.96% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 2660.96% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 3.12
   },
   {
     "id": "a9e3b33f",
@@ -28389,6 +28389,74 @@
       "long_contract": "PYTH/USDC PERP"
     },
     "notes": "Bot自動エントリー: APR 265.61% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "2ee8b8c0",
+    "type": "spread",
+    "base_symbol": "MOVE",
+    "notional_usd": 1614.51,
+    "opened_at": "2026-12-27T21:50:45.527780+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "MOVE/USDC PERP",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "MOVE"
+    },
+    "notes": "Bot自動エントリー: APR 1316.81% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "c063eae4",
+    "type": "spread",
+    "base_symbol": "TRX",
+    "notional_usd": 891.56,
+    "opened_at": "2026-12-27T21:50:45.527780+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "TRXUSDT",
+      "long_exchange": "Injective",
+      "long_contract": "TRX/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 126.72% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "9ff2d4ff",
+    "type": "spread",
+    "base_symbol": "LTC",
+    "notional_usd": 486.71,
+    "opened_at": "2026-12-27T21:50:45.527780+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Backpack",
+      "short_contract": "LTC_USDC_PERP",
+      "long_exchange": "Injective",
+      "long_contract": "LTC/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 114.42% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "ac970498",
+    "type": "spread",
+    "base_symbol": "CC",
+    "notional_usd": 856.73,
+    "opened_at": "2026-12-27T21:50:45.527780+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "CCUSDT",
+      "long_exchange": "Backpack",
+      "long_contract": "CC_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 79.75% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
