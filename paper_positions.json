@@ -28633,16 +28633,16 @@
     "base_symbol": "ADA",
     "notional_usd": 2488.45,
     "opened_at": "2026-12-28T20:36:41.363227+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-29T03:27:31.938049+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "ADA_USDC_PERP",
       "long_exchange": "Injective",
       "long_contract": "ADA/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 394.27% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 394.27% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 5.86
   },
   {
     "id": "9f0156f8",
@@ -28659,6 +28659,40 @@
       "long_contract": "SOXLUSDT"
     },
     "notes": "Bot自動エントリー: APR 23.68% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "8ddd7674",
+    "type": "spread",
+    "base_symbol": "PYTH",
+    "notional_usd": 501.29,
+    "opened_at": "2026-12-29T03:27:31.938049+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "PYTH",
+      "long_exchange": "Injective",
+      "long_contract": "PYTH/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 370.84% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "92c56985",
+    "type": "spread",
+    "base_symbol": "JTO",
+    "notional_usd": 1448.13,
+    "opened_at": "2026-12-29T03:27:31.938049+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Backpack",
+      "short_contract": "JTO_USDC_PERP",
+      "long_exchange": "Injective",
+      "long_contract": "JTO/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 190.30% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
