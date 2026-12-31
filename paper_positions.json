@@ -26775,15 +26775,15 @@
     "base_symbol": "ASTER",
     "notional_usd": 1682.32,
     "opened_at": "2026-12-16T23:46:42.906022+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-31T03:22:01.339158+00:00",
     "legs": {
       "exchange": "Aster",
       "contract": "ASTERUSDT",
       "perp_side": "short"
     },
-    "notes": "Bot自動エントリー: APR 35.10% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 35.10% / リスク倍率 1.00 / 自動クローズ: 最大保有期間(14日)に到達",
+    "realized_pnl_usd": 10.06
   },
   {
     "id": "27fe720c",
@@ -28973,16 +28973,16 @@
     "base_symbol": "ADA",
     "notional_usd": 235.96,
     "opened_at": "2026-12-30T16:48:03.909603+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-31T03:22:01.339158+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "ADAUSDT",
       "long_exchange": "Injective",
       "long_contract": "ADA/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 490.78% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 490.78% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 1.14
   },
   {
     "id": "67824114",
@@ -28990,16 +28990,16 @@
     "base_symbol": "PYTH",
     "notional_usd": 1248.08,
     "opened_at": "2026-12-30T16:48:03.909603+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-31T03:22:01.339158+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "PYTH",
       "long_exchange": "Injective",
       "long_contract": "PYTH/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 359.75% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 359.75% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 5.49
   },
   {
     "id": "ab884036",
@@ -29058,16 +29058,16 @@
     "base_symbol": "DOGE",
     "notional_usd": 1568.57,
     "opened_at": "2026-12-30T22:41:50.795389+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2026-12-31T03:22:01.339158+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "DOGE_USDC_PERP",
       "long_exchange": "Injective",
       "long_contract": "DOGE/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 143.20% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 143.20% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -1.65
   },
   {
     "id": "8b013ba1",
@@ -29116,6 +29116,73 @@
       "perp_side": "short"
     },
     "notes": "Bot自動エントリー: APR 11.31% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "bc1b9d3d",
+    "type": "spread",
+    "base_symbol": "INIT",
+    "notional_usd": 1248.08,
+    "opened_at": "2026-12-31T03:22:01.339158+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "INITUSDT",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "INIT"
+    },
+    "notes": "Bot自動エントリー: APR 769.01% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "91aa5f12",
+    "type": "carry",
+    "base_symbol": "TAG",
+    "notional_usd": 219.21,
+    "opened_at": "2026-12-31T03:22:01.339158+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Aster",
+      "contract": "TAGUSDT",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 63.12% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "58a7c66d",
+    "type": "spread",
+    "base_symbol": "CC",
+    "notional_usd": 599.94,
+    "opened_at": "2026-12-31T03:22:01.339158+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "CCUSDT",
+      "long_exchange": "Backpack",
+      "long_contract": "CC_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 37.52% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "138fbded",
+    "type": "spread",
+    "base_symbol": "SKHYNIX",
+    "notional_usd": 1920.14,
+    "opened_at": "2026-12-31T03:22:01.339158+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "SKHYNIXUSDT",
+      "long_exchange": "Aster",
+      "long_contract": "SKHYNIXUSD1"
+    },
+    "notes": "Bot自動エントリー: APR 25.17% / リスク倍率 1.00",
     "realized_pnl_usd": null
   }
 ]
