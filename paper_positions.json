@@ -29191,16 +29191,16 @@
     "base_symbol": "BCH",
     "notional_usd": 1604.06,
     "opened_at": "2026-12-31T19:25:26.450560+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2027-01-01T23:10:03.129441+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "BCH",
       "long_exchange": "Injective",
       "long_contract": "BCH/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 316.11% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 316.11% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.56
   },
   {
     "id": "a0c0e03f",
@@ -29208,16 +29208,16 @@
     "base_symbol": "PYTH",
     "notional_usd": 1396.14,
     "opened_at": "2026-12-31T19:25:26.450560+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2027-01-01T23:10:03.129441+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "PYTH",
       "long_exchange": "Injective",
       "long_contract": "PYTH/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 266.49% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 266.49% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.54
   },
   {
     "id": "3117671e",
@@ -29384,6 +29384,39 @@
       "long_contract": "SPCXUSD1"
     },
     "notes": "Bot自動エントリー: APR 13.61% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "b3480f7e",
+    "type": "spread",
+    "base_symbol": "XMR",
+    "notional_usd": 3000.2,
+    "opened_at": "2027-01-01T23:10:03.129441+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "XMR/USDC PERP",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "XMR"
+    },
+    "notes": "Bot自動エントリー: APR 182.61% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "68e94d65",
+    "type": "carry",
+    "base_symbol": "SUI",
+    "notional_usd": 276.63,
+    "opened_at": "2027-01-01T23:10:03.129441+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Backpack",
+      "contract": "SUI_USDC_PERP",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 10.14% / リスク倍率 1.00",
     "realized_pnl_usd": null
   }
 ]
