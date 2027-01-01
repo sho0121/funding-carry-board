@@ -29326,16 +29326,16 @@
     "base_symbol": "CC",
     "notional_usd": 638.8,
     "opened_at": "2027-01-01T09:11:50.750185+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2027-01-01T17:55:57.367595+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "CCUSDT",
       "long_exchange": "Backpack",
       "long_contract": "CC_USDC_PERP"
     },
-    "notes": "Bot自動エントリー: APR 87.97% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 87.97% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.82
   },
   {
     "id": "88eacd06",
@@ -29367,6 +29367,23 @@
       "perp_side": "short"
     },
     "notes": "Bot自動エントリー: APR 26.61% / リスク倍率 1.00",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "374cc17d",
+    "type": "spread",
+    "base_symbol": "SPCX",
+    "notional_usd": 638.8,
+    "opened_at": "2027-01-01T17:55:57.367595+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "SPCXUSDT",
+      "long_exchange": "Aster",
+      "long_contract": "SPCXUSD1"
+    },
+    "notes": "Bot自動エントリー: APR 13.61% / リスク倍率 1.00",
     "realized_pnl_usd": null
   }
 ]
