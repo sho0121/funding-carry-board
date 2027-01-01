@@ -29174,16 +29174,16 @@
     "base_symbol": "SKHYNIX",
     "notional_usd": 1920.14,
     "opened_at": "2026-12-31T03:22:01.339158+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2027-01-01T01:09:59.160838+00:00",
     "legs": {
       "short_exchange": "Aster",
       "short_contract": "SKHYNIXUSDT",
       "long_exchange": "Aster",
       "long_contract": "SKHYNIXUSD1"
     },
-    "notes": "Bot自動エントリー: APR 25.17% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 25.17% / リスク倍率 1.00 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -3.01
   },
   {
     "id": "22aae23b",
@@ -29225,16 +29225,16 @@
     "base_symbol": "MNT",
     "notional_usd": 232.68,
     "opened_at": "2026-12-31T19:25:26.450560+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2027-01-01T01:09:59.160838+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "MNT/USDC PERP",
       "long_exchange": "Backpack",
       "long_contract": "MNT_USDC_PERP"
     },
-    "notes": "Bot自動エントリー: APR 133.52% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 133.52% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.38
   },
   {
     "id": "a5572811",
@@ -29242,15 +29242,65 @@
     "base_symbol": "HYPE",
     "notional_usd": 1571.85,
     "opened_at": "2026-12-31T19:25:26.450560+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2027-01-01T01:09:59.160838+00:00",
     "legs": {
       "short_exchange": "Backpack",
       "short_contract": "HYPE_USDC_PERP",
       "long_exchange": "Injective",
       "long_contract": "HYPE/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 78.35% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 78.35% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -1.89
+  },
+  {
+    "id": "3609f938",
+    "type": "spread",
+    "base_symbol": "TURBO",
+    "notional_usd": 1804.53,
+    "opened_at": "2027-01-01T01:09:59.160838+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "TURBO/USDC PERP",
+      "long_exchange": "Aster",
+      "long_contract": "TURBOUSDT"
+    },
+    "notes": "Bot自動エントリー: APR 208.22% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "22b3d13a",
+    "type": "spread",
+    "base_symbol": "GRAM",
+    "notional_usd": 551.9,
+    "opened_at": "2027-01-01T01:09:59.160838+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Aster",
+      "short_contract": "GRAMUSDT",
+      "long_exchange": "Backpack",
+      "long_contract": "GRAM_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 32.67% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "46b0621c",
+    "type": "carry",
+    "base_symbol": "STAR",
+    "notional_usd": 1411.73,
+    "opened_at": "2027-01-01T01:09:59.160838+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "exchange": "Aster",
+      "contract": "STARUSDT",
+      "perp_side": "short"
+    },
+    "notes": "Bot自動エントリー: APR 27.66% / リスク倍率 1.00",
     "realized_pnl_usd": null
   }
 ]
