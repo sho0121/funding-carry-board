@@ -28230,15 +28230,15 @@
     "base_symbol": "XRP",
     "notional_usd": 635.91,
     "opened_at": "2026-12-26T23:21:43.754885+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2027-01-02T11:56:55.120309+00:00",
     "legs": {
       "exchange": "Backpack",
       "contract": "XRP_USDC_PERP",
       "perp_side": "short"
     },
-    "notes": "Bot自動エントリー: APR 10.95% / リスク倍率 1.00",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 10.95% / リスク倍率 1.00 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.04
   },
   {
     "id": "c8349271",
@@ -29392,16 +29392,16 @@
     "base_symbol": "XMR",
     "notional_usd": 3000.2,
     "opened_at": "2027-01-01T23:10:03.129441+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2027-01-02T11:56:55.120309+00:00",
     "legs": {
       "short_exchange": "Injective",
       "short_contract": "XMR/USDC PERP",
       "long_exchange": "Hyperliquid",
       "long_contract": "XMR"
     },
-    "notes": "Bot自動エントリー: APR 182.61% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 182.61% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": 1.86
   },
   {
     "id": "68e94d65",
@@ -29442,15 +29442,66 @@
     "base_symbol": "OP",
     "notional_usd": 1431.31,
     "opened_at": "2027-01-02T04:32:14.875598+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2027-01-02T11:56:55.120309+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "OP",
       "long_exchange": "Injective",
       "long_contract": "OP/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 175.44% / リスク倍率 0.85",
+    "notes": "Bot自動エントリー: APR 175.44% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -0.77
+  },
+  {
+    "id": "2ca5ba13",
+    "type": "spread",
+    "base_symbol": "JUP",
+    "notional_usd": 1502.73,
+    "opened_at": "2027-01-02T11:56:55.120309+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "JUP",
+      "long_exchange": "Injective",
+      "long_contract": "JUP/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 283.35% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "bb1f18fd",
+    "type": "spread",
+    "base_symbol": "LINK",
+    "notional_usd": 2928.78,
+    "opened_at": "2027-01-02T11:56:55.120309+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Hyperliquid",
+      "short_contract": "LINK",
+      "long_exchange": "Injective",
+      "long_contract": "LINK/USDC PERP"
+    },
+    "notes": "Bot自動エントリー: APR 180.85% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "5d3882a9",
+    "type": "spread",
+    "base_symbol": "SEI",
+    "notional_usd": 124.19,
+    "opened_at": "2027-01-02T11:56:55.120309+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "SEI/USDC PERP",
+      "long_exchange": "Backpack",
+      "long_contract": "SEI_USDC_PERP"
+    },
+    "notes": "Bot自動エントリー: APR 27.50% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
