@@ -29459,16 +29459,16 @@
     "base_symbol": "JUP",
     "notional_usd": 1502.73,
     "opened_at": "2027-01-02T11:56:55.120309+00:00",
-    "status": "open",
-    "closed_at": null,
+    "status": "closed",
+    "closed_at": "2027-01-02T17:50:20.443742+00:00",
     "legs": {
       "short_exchange": "Hyperliquid",
       "short_contract": "JUP",
       "long_exchange": "Injective",
       "long_contract": "JUP/USDC PERP"
     },
-    "notes": "Bot自動エントリー: APR 283.35% / リスク倍率 0.85",
-    "realized_pnl_usd": null
+    "notes": "Bot自動エントリー: APR 283.35% / リスク倍率 0.85 / 自動クローズ: 対象の裁定機会が消滅",
+    "realized_pnl_usd": -2.04
   },
   {
     "id": "bb1f18fd",
@@ -29502,6 +29502,23 @@
       "long_contract": "SEI_USDC_PERP"
     },
     "notes": "Bot自動エントリー: APR 27.50% / リスク倍率 0.85",
+    "realized_pnl_usd": null
+  },
+  {
+    "id": "a49052de",
+    "type": "spread",
+    "base_symbol": "XMR",
+    "notional_usd": 1502.73,
+    "opened_at": "2027-01-02T17:50:20.443742+00:00",
+    "status": "open",
+    "closed_at": null,
+    "legs": {
+      "short_exchange": "Injective",
+      "short_contract": "XMR/USDC PERP",
+      "long_exchange": "Hyperliquid",
+      "long_contract": "XMR"
+    },
+    "notes": "Bot自動エントリー: APR 188.90% / リスク倍率 0.85",
     "realized_pnl_usd": null
   }
 ]
